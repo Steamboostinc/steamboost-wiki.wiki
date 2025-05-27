@@ -6,4 +6,4 @@ What is __Steamplanet__? The Steamplanet is product developing by __Steamboost__
 More coming soon.
 
 __Available on GitHub and Discord.__
-![](https://cdn.discordapp.com/attachments/1365625978482856039/1376638598983454720/Untitled_4.png?ex=68360e1a&is=6834bc9a&hm=61e01e58f1e50d3fe823d47a29b5e8169d8f907dd6ec9bfc530b9be05ad5f844&)
+![](https://cdn.discordapp.com/attachments/1365625978482856039/1376939112690352138/Untitled_10.png?ex=683725fa&is=6835d47a&hm=6dda2d1ced32417a2aae01a8914cf6974b1c1705168f754b27be6e089b32d545&)
