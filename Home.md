@@ -1,8 +1,9 @@
-![](https://cdn.discordapp.com/attachments/1365625978482856039/1377013974779953232/Untitled_11.png?ex=68376bb3&is=68361a33&hm=517abf7052f275936b27ccd5a8851621f9ba1e009736b124a516a94e25fe428f&)Steamboost Inc is Incorporated small company on platforms __GitHub__ and __Discord__. This small company is developing one person - __Steamboost__.
-
-![](https://cdn.discordapp.com/attachments/1365625978482856039/1377326339786408057/Untitled_10.png?ex=68388e9c&is=68373d1c&hm=fec91826706f7c3549c201cfccd5195c21ac947c6acc44ce01e9e3b716486852&)What is __Steamplanet__? The Steamplanet is product developing by __Steamboost__ person.
+![](https://cdn.discordapp.com/attachments/1365625978482856039/1377368572900147220/Untitled_6.png?ex=6838b5f2&is=68376472&hm=3a6ed38d0995b7e2b1179499e9e3835cec54c56c1955032a536a1891ab4a505a&)
+Steamboost Inc is Incorporated small company on platforms __GitHub__ and __Discord__. This small company is developing one person - __Steamboost__
+![](https://cdn.discordapp.com/attachments/1365625978482856039/1377368586397552670/Untitled_9.png?ex=6838b5f5&is=68376475&hm=e04916deabb7e999fe2131638b672d56d598cabf31b0a44b099ef8042075ad55&)
+What is __Steamplanet__? The Steamplanet is product developing by __Steamboost__ person.
 
 More coming soon.
 
 __Available on GitHub and Discord.__
-![](https://cdn.discordapp.com/attachments/1365625978482856039/1377326352793079818/Untitled_13.png?ex=68388e9f&is=68373d1f&hm=0fcf136da0f46001b3103374facbf10242d1aa23abbaa9d2abe409639713b868&)
+![](https://cdn.discordapp.com/attachments/1365625978482856039/1377368599026466836/Untitled_10.png?ex=6838b5f8&is=68376478&hm=9a0ec0ef0452cdc9139e29effdd00f592e2881c0d4529dd009d2bba2eb59ee54&)
